@@ -4,7 +4,7 @@ Tout module DOIT respecter ces formats de retour pour garantir l'intégration.
 
 ---
 
-## 1. MODULE SNMP (Responsable : [Nom du Collègue])
+## 1. MODULE SNMP (Responsable : [Aida Diatta])
 **Fichier :** `src/core/snmp_manager.py`
 **Classe :** `SNMPManager`
 
@@ -37,7 +37,7 @@ Tout module DOIT respecter ces formats de retour pour garantir l'intégration.
 
 ---
 
-## 2. MODULE NAGIOS (Responsable : [Nom du Collègue])
+## 2. MODULE NAGIOS (Responsable : [Yaye Amanatou Ndiaye])
 **Fichier :** `src/core/nagios_manager.py`
 **Classe :** `NagiosManager`
 
@@ -77,7 +77,7 @@ Tout module DOIT respecter ces formats de retour pour garantir l'intégration.
 
 ---
 
-## 3. MODULE WIRESHARK (Responsable : [Nom du Collègue])
+## 3. MODULE WIRESHARK (Responsable : [Seynabou Diop])
 **Fichier :** `src/core/wireshark_manager.py`
 **Classe :** `WiresharkManager`
 

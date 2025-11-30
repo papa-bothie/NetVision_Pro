@@ -1,0 +1,18 @@
+# --- Interface Graphique (GUI) ---
+PyQt5>=5.15.0
+matplotlib>=3.5.0
+
+# --- Module SNMP ---
+pysnmp>=4.4.12
+pysnmp-crypto
+
+# --- Module Wireshark / Analyse Réseau ---
+pyshark>=0.4.5
+netifaces>=0.11.0
+
+# --- Module Nagios / API ---
+requests>=2.28.0
+
+# --- Utilitaires & Développement ---
+python-dateutil
+pytest>=7.0.0

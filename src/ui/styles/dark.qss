@@ -1,0 +1,124 @@
+/* Dark Theme for NetVision Pro */
+
+QMainWindow {
+    background-color: #1e1e2e;
+}
+
+QWidget {
+    font-family: "Roboto", "Open Sans", sans-serif;
+    font-size: 14px;
+    color: #cdd6f4;
+}
+
+/* Sidebar / Navigation */
+QListWidget {
+    background-color: #181825;
+    border: none;
+    border-right: 1px solid #313244;
+    outline: none;
+}
+
+QListWidget::item {
+    height: 50px;
+    padding-left: 15px;
+    border-left: 4px solid transparent;
+}
+
+QListWidget::item:selected {
+    background-color: #313244;
+    color: #89b4fa;
+    border-left: 4px solid #89b4fa;
+}
+
+QListWidget::item:hover {
+    background-color: #1e1e2e;
+}
+
+/* GroupBox / Cards */
+QGroupBox {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 10px;
+    color: #a6adc8;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #b4befe;
+}
+
+QPushButton:pressed {
+    background-color: #74c7ec;
+}
+
+/* Table Widget */
+QTableWidget {
+    background-color: #181825;
+    border: 1px solid #313244;
+    gridline-color: #313244;
+    selection-background-color: #313244;
+    selection-color: #cdd6f4;
+}
+
+QHeaderView::section {
+    background-color: #1e1e2e;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #313244;
+    font-weight: bold;
+    color: #a6adc8;
+}
+
+/* Labels */
+QLabel {
+    color: #cdd6f4;
+}
+
+/* LineEdit */
+QLineEdit {
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: #181825;
+    color: #cdd6f4;
+}
+
+QLineEdit:focus {
+    border: 1px solid #89b4fa;
+}
+
+/* ScrollBar */
+QScrollBar:vertical {
+    border: none;
+    background: #1e1e2e;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #45475a;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
